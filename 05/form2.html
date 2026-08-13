@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <a href="form1.html"> open form1</a>
+    <br>
+    <a href="form3.html"> open form3</a>
+    
+    <fieldset>
+        <legend> <h1> my feed back form </h1></legend>
+    <ul>
+        <li><label for=""> Name: </label><input type="text" placeholder="enter your name"></li>
+        <li><label for=""> Email: </label><input type="text" placeholder="enter your email "></li>
+        <li><label for=""> Password: </label><input type="text" placeholder="enter your password "></li>
+    </ul>
+    <ul type="disc">
+        <li> Pleas check all the emotions that apply to you :</li>
+    </ul>
+    <ul type="cicle">
+        <ul>
+            <li><label for="yy">Angry</label><input type="checkbox" id="yy"></li>
+            <li><label for="mm">Sad</label><input type="checkbox" id="mm"></li>
+            <li><label for="ss">Happy</label><input type="checkbox" id="ss"></li>
+            <li><label for="oo">Ambivalent</label><input type="checkbox" id="oo"></li>
+        </ul>
+    </ul>
+    <ul>
+        <li>How satisfied were you with our service ?</li>
+    </ul>
+    <ul type="cicle">
+        <ul>
+            <li><label for="ha">Very satisfied</label><input type="radio" id="ha" name="gender" ></li>
+            <li><label for="hl">satisfied</label><input type="radio" id="hl" name="gender" ></li>
+            <li><label for="hk">Didnt care</label><input type="radio" id="hk" name="gender" ></li>
+            <li><label for="hj">Dissatisfied</label><input type="radio" id="hj" name="gender" ></li>
+            <li><label for="hn">Very Dissatisfied</label><input type="radio" id="hn" name="gender" ></li>
+        </ul>
+    </ul>
+    <ul tyoe="disc">
+        <li>Further comments :</li>
+    </ul>
+    <form>
+        <label for="feedback"></label>
+        <br>
+        <textarea name="feedback" id="feedback" rows="4" cols="50"></textarea>
+    </form>
+    <ul type="disc">
+        <li> Bio photo : <input type="button" value="Choose File" name="btn" id="btn"  > No file chosen </li>
+        <li> Location visited: <select>
+                <option value="">select location</option>
+                <option value="">Aleepo</option>
+                <option value="">Homse</option>
+                <option value="">Idlib</option>
+            </select> </li>
+        <br>
+        <li><input type="button" value="submit" name="btn" id="btn" ></li>
+
+    </ul>
+</fieldset>
+</body>
+
+</html>
